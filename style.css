@@ -1,0 +1,535 @@
+/* ===========================
+   VEXXOR PREMIUM STYLE
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Space Grotesk',sans-serif;
+background:#05070d;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:
+radial-gradient(circle at top,#00c8ff20,transparent 45%),
+radial-gradient(circle at bottom,#0066ff18,transparent 45%);
+
+z-index:-1;
+
+}
+
+/* Header */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:18px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(5,8,15,.70);
+
+backdrop-filter:blur(16px);
+
+z-index:999;
+
+}
+
+/* Logo */
+
+.logo{
+
+font-family:'Orbitron',sans-serif;
+
+font-size:32px;
+
+font-weight:800;
+
+letter-spacing:3px;
+
+color:#00c8ff;
+
+text-shadow:
+
+0 0 10px #00c8ff,
+
+0 0 20px #00c8ff,
+
+0 0 40px #00c8ff;
+
+}
+
+/* Navbar */
+
+nav{
+
+display:flex;
+
+gap:30px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#fff;
+
+font-size:16px;
+
+transition:.3s;
+
+font-weight:600;
+
+}
+
+nav a:hover{
+
+color:#00c8ff;
+
+}
+
+/* Mobile */
+
+.menu-btn{
+
+display:none;
+
+font-size:28px;
+
+cursor:pointer;
+
+color:#fff;
+
+}
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:140px 10%;
+}
+
+.hero h1{
+font-size:70px;
+font-family:'Orbitron',sans-serif;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#00c8ff;
+text-shadow:0 0 15px #00c8ff;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:#bdbdbd;
+line-height:1.8;
+font-size:18px;
+}
+
+.hero-btns{
+margin-top:35px;
+}
+
+/* Buttons */
+
+.btn,
+.btn2,
+.buy-btn{
+
+display:inline-block;
+
+padding:15px 38px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:700;
+
+transition:.35s;
+
+margin:8px;
+
+}
+
+.btn,
+.buy-btn{
+
+background:#00c8ff;
+
+color:#000;
+
+box-shadow:0 0 20px rgba(0,200,255,.45);
+
+}
+
+.btn:hover,
+.buy-btn:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 0 35px #00c8ff;
+
+}
+
+.btn2{
+
+border:2px solid #00c8ff;
+
+color:#00c8ff;
+
+}
+
+.btn2:hover{
+
+background:#00c8ff;
+
+color:#000;
+
+}
+
+/* Cards */
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+padding:80px 8%;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.08);
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 35px rgba(0,200,255,.30);
+
+}
+
+.card i{
+
+font-size:50px;
+
+color:#00c8ff;
+
+margin-bottom:18px;
+
+}
+
+.card h2{
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+color:#bfbfbf;
+
+margin-bottom:20px;
+
+}
+/* About */
+
+.about-preview{
+
+padding:80px 10%;
+
+text-align:center;
+
+}
+
+.about-preview h2{
+
+font-size:42px;
+
+font-family:'Orbitron',sans-serif;
+
+margin-bottom:20px;
+
+}
+
+.about-preview p{
+
+max-width:800px;
+
+margin:auto;
+
+line-height:1.9;
+
+color:#c8c8c8;
+
+}
+
+/* Footer */
+
+footer{
+
+background:#05070d;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+padding:45px 20px;
+
+text-align:center;
+
+}
+
+.footer-content h2{
+
+font-family:'Orbitron',sans-serif;
+
+color:#00c8ff;
+
+margin-bottom:10px;
+
+}
+
+.footer-links{
+
+margin:20px 0;
+
+}
+
+.footer-links a{
+
+color:#fff;
+
+text-decoration:none;
+
+margin:0 12px;
+
+transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+color:#00c8ff;
+
+}
+
+.social{
+
+margin:25px 0;
+
+}
+
+.social a{
+
+font-size:30px;
+
+color:#00c8ff;
+
+margin:0 12px;
+
+transition:.3s;
+
+}
+
+.social a:hover{
+
+transform:scale(1.2);
+
+}
+
+.copy{
+
+margin-top:20px;
+
+color:#888;
+
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+nav{
+
+display:none;
+
+}
+
+nav.active{
+
+display:flex;
+
+flex-direction:column;
+
+position:absolute;
+
+top:80px;
+
+left:0;
+
+width:100%;
+
+background:#07131f;
+
+padding:25px;
+
+gap:20px;
+
+text-align:center;
+
+}
+
+.menu-btn{
+
+display:block;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#05070d;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:99999;
+transition:.6s;
+}
+
+.loader-logo{
+font-family:'Orbitron',sans-serif;
+font-size:42px;
+font-weight:800;
+color:#00c8ff;
+text-shadow:0 0 10px #00c8ff,0 0 20px #00c8ff,0 0 40px #00c8ff;
+animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+
+/* Floating WhatsApp */
+
+.whatsapp-float{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:60px;
+
+height:60px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+color:#fff;
+
+text-decoration:none;
+
+box-shadow:0 0 20px rgba(37,211,102,.5);
+
+z-index:9999;
+
+transition:.3s;
+
+}
+
+.whatsapp-float:hover{
+
+transform:scale(1.12);
+
+box-shadow:0 0 35px #25D366;
+
+}
